@@ -1,15 +1,14 @@
-version: 2.2.3
+version: 2.2.5
 description: Cherry Studio - AI-powered coding assistant
 homepage: https://cherry-ai.com/
 license:
   identifier: Proprietary
-url: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.3/Cherry-Studio-2.2.3-win-x64-portable.exe
-hash: sha256:46a49ee01a2138dcf8a4d8666d28cf91c649af3203820ef8ba2abfda3a905bc6
+url: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-x64-portable.exe
+hash: 80031e1d34295922c477e4d7cab9d3f04b9bd109a6b22de9ade60bb2b1866559
 installer:
   script: |
     $exeFile = (Get-ChildItem "$dir" -Filter "Cherry-Studio-*-portable.exe" | Select-Object -First 1).FullName
     Move-Item -Path "$exeFile" -Destination "$dir\Cherry-Studio.exe" -Force
-
 bin: Cherry-Studio.exe
 shortcuts:
 - - Cherry-Studio.exe
