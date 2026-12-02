@@ -1,11 +1,11 @@
-version: "621.40"
+version: "621.47"
 description: NVIDIA RTX Enterprise driver, Production Branch (ODE), for RTX PRO / Quadro workstation GPUs
 homepage: https://www.nvidia.com/en-us/drivers/
 license:
   identifier: Proprietary
   url: https://www.nvidia.com/en-us/about-nvidia/eula-agreement/
-url: https://cn.download.nvidia.cn/Windows/Quadro_Certified/621.40/621.40-quadro-rtx-desktop-notebook-win10-win11-64bit-international-dch-whql.exe#/dl.7z
-hash: fa5f56a2bb08fe52995c8c6825816250109366917d7d323d9ac0905f9980c756
+url: https://cn.download.nvidia.cn/Windows/Quadro_Certified/621.47/621.47-quadro-rtx-desktop-notebook-win10-win11-64bit-international-dch-whql.exe#/dl.7z
+hash: f6e4b45bd47826b3fce06bc0a59d80f984340cbf291610993a86030418a1bea7
 download_headers:
   Referer: https://www.nvidia.com/en-us/drivers/
 post_install: Remove-Item "$dir\*" -Recurse -Force | Out-Null
