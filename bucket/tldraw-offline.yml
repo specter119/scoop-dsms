@@ -1,4 +1,4 @@
-version: 1.25.0
+version: 1.26.0
 description: A desktop app for drawing, diagramming, and whiteboarding with local files.
 homepage: https://offline.tldraw.com/
 license:
@@ -6,14 +6,14 @@ license:
   url: https://github.com/tldraw/tldraw-office#license
 architecture:
   64bit:
-    url: https://github.com/tldraw/tldraw-office/releases/download/v1.25.0/tldraw-office-win-x64.exe#/dl.7z
-    hash: sha512:7ce4db94eaa8fc117aec64b4e0d91c312b1a85b1c8e06981c603c416690c35f7e0d1a98a0cb1d0f936a17fda344449f407a2e968ab2a27e3a8f720f8f0f00253
+    url: https://github.com/tldraw/tldraw-office/releases/download/v1.26.0/tldraw-office-win-x64.exe#/dl.7z
+    hash: sha512:a65d33fca3b5200fe7a3454ba48dc58a9c24882e8df98bbee6aca423b46f4dc3dddd62bb0ef7113ea6f77e4b2061eece12f2b8304e5ee75e27d26d802d919b7e
     pre_install:
     - Expand-7zipArchive $dir/`$PLUGINSDIR/app-64.7z $dir -Removal
     - Remove-Item "$dir\`$PLUGINSDIR", "$dir\`$R0", "$dir\uninstallerIcon.ico" -Recurse -Force -ErrorAction SilentlyContinue
   arm64:
-    url: https://github.com/tldraw/tldraw-office/releases/download/v1.25.0/tldraw-office-win-arm64.exe#/dl.7z
-    hash: sha512:40291507ab779218573e2f51efc02f52b7c88f4ea5cc168641ffbbd4d52a792bfffdf98768814c94c50ddc6a0ac38602caa4a5c89706d0faddd9d2fe4ad660e2
+    url: https://github.com/tldraw/tldraw-office/releases/download/v1.26.0/tldraw-office-win-arm64.exe#/dl.7z
+    hash: sha512:e3c724d41cffd5f460e9d410f310a7a5b8a743257348c4a4094bb203fa76c20f9670d66b715f32172d185d14e697b3378d8a31e2e0311f8a2661f7b2b0eb8a7b
     pre_install:
     - Expand-7zipArchive $dir/`$PLUGINSDIR/app-arm64.7z $dir -Removal
     - Remove-Item "$dir\`$PLUGINSDIR", "$dir\`$R0", "$dir\uninstallerIcon.ico" -Recurse -Force -ErrorAction SilentlyContinue
