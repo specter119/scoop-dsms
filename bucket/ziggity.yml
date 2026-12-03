@@ -1,0 +1,21 @@
+version: 0.73.0
+description: A fast terminal UI for Git, written in Zig.
+homepage: https://ziggity.dev
+license:
+  identifier: MIT
+  url: https://github.com/simoarpe/ziggity/blob/main/LICENSE
+notes: |
+  ziggity drives git as a subprocess, so it needs git on your PATH
+  (Git for Windows, or `scoop install git`).
+suggest:
+  git: git
+architecture:
+  64bit:
+    url: https://github.com/simoarpe/ziggity/releases/download/v0.73.0/ziggity-v0.73.0-x86_64-windows-gnu.zip
+    hash: d29bc29838efc47154ed41e1eb42b984df018990c5e5b5b60e866cf6c7cc313f
+bin: ziggity.exe
+checkver: github
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/simoarpe/ziggity/releases/download/v$version/ziggity-v$version-x86_64-windows-gnu.zip

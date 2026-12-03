@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **56**
+Active manifests: **57**
 
 | Package | Description |
 | --- | --- |
@@ -69,6 +69,7 @@ Active manifests: **56**
 | `yansu` | Yansu is a proactive AI agent that observes how you work and ships bespoke software on your behalf.<br>Version: `0.1.353`<br>[Homepage](https://yansu.ai) |
 | `zeal` | An offline documentation browser for software developers<br>Version: `0.9.2`<br>[Homepage](https://zealdocs.org) |
 | `zen-browser-optimized` | Experience tranquillity while browsing the web without people tracking you!<br>Version: `1.25b`<br>[Homepage](https://zen-browser.app/) |
+| `ziggity` | A fast terminal UI for Git, written in Zig.<br>Version: `0.73.0`<br>[Homepage](https://ziggity.dev) |
 
 ## Pinned Archive History
 
