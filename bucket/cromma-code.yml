@@ -1,0 +1,119 @@
+version: 1.0.41
+description: The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.
+homepage: https://cromma.ai/code
+license:
+  identifier: Freeware
+  url: https://github.com/CrommaAI/crommacode/blob/main/LICENSE
+notes: |
+  The crommacode:// URL protocol is registered on install. To restore it, run:
+  reg import "$dir\install-protocol.reg"
+  For a global install, run it from an elevated terminal; a per-user registration
+  takes precedence over the global one.
+  CrommaCode checks for updates on its own and runs the upstream installer, which may
+  install a separate copy to %LOCALAPPDATA%\Programs\CrommaCode outside Scoop. Use
+  `scoop update cromma-code` to keep the Scoop copy current.
+architecture:
+  64bit:
+    url: https://dl.cromma.ai/code/artifacts/1.0.41/CrommaCode-1.0.41-windows-x64-setup.exe#/setup.exe
+    hash: cfd089e18316b35ffb1b15a58e36685bdf3af69fd8476bee49fbe4fc2223f462
+pre_install: |
+  # The setup is a custom Rust installer: a 64-byte trailer ending in 'CCSETUP1' gives the
+  # offset and length of a raw deflate stream holding a u32-prefixed JSON file list
+  # followed by the file contents back to back.
+  Add-Type -AssemblyName System.IO.Compression
+  $expected = @('cromma-bees.exe', 'crommacode.exe', 'resources/opening.mp4')
+  # uninstall.exe is the setup stub itself and would touch the registry.
+  $skipped = @('uninstall.exe')
+  $setup = "$dir\setup.exe"
+  $stream = [IO.File]::OpenRead($setup)
+  try {
+    $reader = New-Object IO.BinaryReader($stream)
+    $stream.Seek(-64, [IO.SeekOrigin]::End) | Out-Null
+    $offset = $reader.ReadInt64()
+    $packed = $reader.ReadInt64()
+    $stream.Seek(-8, [IO.SeekOrigin]::End) | Out-Null
+    if ([Text.Encoding]::ASCII.GetString($reader.ReadBytes(8)) -ne 'CCSETUP1' -or
+        $offset -le 0 -or $packed -le 0 -or $offset + $packed -gt $stream.Length - 64) {
+      throw 'Unrecognized CrommaCode setup format.'
+    }
+    $stream.Seek($offset, [IO.SeekOrigin]::Begin) | Out-Null
+    $deflate = New-Object IO.Compression.DeflateStream($stream, [IO.Compression.CompressionMode]::Decompress)
+    $payload = New-Object IO.BinaryReader($deflate)
+    $length = $payload.ReadUInt32()
+    if ($length -gt 1MB) { throw 'CrommaCode file list is too large.' }
+    $header = $payload.ReadBytes($length)
+    if ($header.Length -ne $length) { throw 'Truncated CrommaCode file list.' }
+    $files = @(([Text.Encoding]::UTF8.GetString($header) | ConvertFrom-Json).files)
+    $paths = @($files | ForEach-Object { $_.path })
+    $layout = ($paths | Sort-Object) -join '|'
+    if ($layout -ne ((($expected + $skipped) | Sort-Object) -join '|')) {
+      throw "Unexpected CrommaCode payload layout: $($paths -join ', ')."
+    }
+    $buffer = New-Object byte[] 1048576
+    foreach ($file in $files) {
+      $target = if ($skipped -contains $file.path) { $null } else { Join-Path $dir $file.path }
+      $out = $null
+      if ($target) {
+        New-Item (Split-Path $target) -ItemType Directory -Force | Out-Null
+        $out = [IO.File]::Create($target)
+      }
+      try {
+        $left = [long]$file.size
+        while ($left -gt 0) {
+          $read = $deflate.Read($buffer, 0, [int][Math]::Min($buffer.Length, $left))
+          if ($read -le 0) { throw "Truncated payload at $($file.path)." }
+          if ($out) { $out.Write($buffer, 0, $read) }
+          $left -= $read
+        }
+      } finally {
+        if ($out) { $out.Dispose() }
+      }
+      if ($target -and (Get-FileHash $target -Algorithm SHA256).Hash -ne $file.sha256) {
+        throw "Hash mismatch for $($file.path)."
+      }
+    }
+  } finally {
+    $stream.Dispose()
+  }
+  Remove-Item $setup -Force
+post_install: |
+  $exepath = "$dir\crommacode.exe".Replace('\', '\\')
+  $root = if ($global) { 'HKEY_LOCAL_MACHINE' } else { 'HKEY_CURRENT_USER' }
+  @(
+    'Windows Registry Editor Version 5.00'
+    ''
+    "[$root\Software\Classes\crommacode]"
+    '@="URL:CrommaCode"'
+    '"URL Protocol"=""'
+    ''
+    "[$root\Software\Classes\crommacode\DefaultIcon]"
+    "@=`"\`"$exepath\`",0`""
+    ''
+    "[$root\Software\Classes\crommacode\shell\open\command]"
+    "@=`"\`"$exepath\`" \`"%1\`"`""
+  ) | Set-Content "$dir\install-protocol.reg" -Encoding Unicode
+  $import = Start-Process reg.exe -ArgumentList 'import', "`"$dir\install-protocol.reg`"" -Wait -PassThru -WindowStyle Hidden
+  if ($import.ExitCode -ne 0) { throw "Failed to register the crommacode:// protocol (reg.exe exit code $($import.ExitCode))." }
+uninstaller:
+  script: |
+    if ($cmd -eq 'uninstall') {
+      $key = "$(if ($global) { 'HKLM' } else { 'HKCU' }):\Software\Classes\crommacode"
+      $command = (Get-ItemProperty "$key\shell\open\command" -ErrorAction SilentlyContinue).'(default)'
+      # Keep the protocol if the upstream installer has since taken it over.
+      if ($command -and $command.StartsWith("`"$(Split-Path $dir)\", [StringComparison]::OrdinalIgnoreCase)) {
+        Remove-Item $key -Recurse -Force
+      }
+    }
+shortcuts:
+- - crommacode.exe
+  - CrommaCode
+checkver:
+  url: https://dl.cromma.ai/code/stable/latest.json
+  jsonpath: $.version
+autoupdate:
+  architecture:
+    64bit:
+      url: https://dl.cromma.ai/code/artifacts/$version/CrommaCode-$version-windows-x64-setup.exe#/setup.exe
+      hash:
+        url: https://dl.cromma.ai/code/stable/latest.json
+        jsonpath: $.platforms['windows-x86_64'].sha256
