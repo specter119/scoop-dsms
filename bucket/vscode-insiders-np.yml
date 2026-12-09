@@ -1,4 +1,4 @@
-version: 1.150.0-455c7d918d75bf2f9671ebbe9ca413a47e120d04
+version: 1.151.0-857560b3576c70758f05412c2b8b2a10ae506d4e
 description: Visual Studio Code is a lightweight but powerful source code editor (Insiders Edition).
 homepage: https://code.visualstudio.com/
 license:
@@ -11,8 +11,8 @@ notes: |
   reg import "$dir\install-associations.reg"
 architecture:
   64bit:
-    url: https://vscode.download.prss.microsoft.com/dbazure/download/insider/455c7d918d75bf2f9671ebbe9ca413a47e120d04/VSCode-win32-x64-1.150.0-insider.zip#/dl.7z
-    hash: 741579cdd11ea488f9384a317181910e854d38c2cf9ef4a508e599d97419e99f
+    url: https://vscode.download.prss.microsoft.com/dbazure/download/insider/857560b3576c70758f05412c2b8b2a10ae506d4e/VSCode-win32-x64-1.151.0-insider.zip#/dl.7z
+    hash: cb0cdee410735bacb95a2aec7659cd3918cd15b64c69a40087e0e0c38677706c
 post_install: |
   $dirpath = "$dir".Replace('\', '\\')
   $exepath = "$dir\Code - Insiders.exe".Replace('\', '\\')
