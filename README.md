@@ -17,13 +17,13 @@ Active manifests: **59**
 | `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.33`<br>[Homepage](https://anystorage.dev/) |
 | `argus` | A fast, modern task manager for Windows, built with Rust and GPUI.<br>Version: `0.8.0`<br>[Homepage](https://argustask.com) |
 | `azurestorageexplorer` | Easily manage the contents of Azure storage account.<br>Version: `1.47.1`<br>[Homepage](https://azure.microsoft.com/en-us/features/storage-explorer/) |
-| `cherry-studio` | Cherry Studio - AI-powered coding assistant<br>Version: `2.2.7`<br>[Homepage](https://cherry-ai.com/) |
+| `cherry-studio` | Cherry Studio - AI-powered coding assistant<br>Version: `2.2.8`<br>[Homepage](https://cherry-ai.com/) |
 | `choose` | A human-friendly and fast alternative to cut (and sometimes awk)<br>Version: `1.3.7`<br>[Homepage](https://github.com/theryangeary/choose) |
-| `con-terminal` | The terminal emulator with AI harness, nothing more.<br>Version: `0.1.0-beta.222`<br>[Homepage](https://con.nowledge.co/) |
+| `con-terminal` | The terminal emulator with AI harness, nothing more.<br>Version: `0.1.0-beta.224`<br>[Homepage](https://con.nowledge.co/) |
 | `confirmo` | A desktop pet developed for Claude Code users.<br>Version: `1.0.96`<br>[Homepage](https://github.com/yetone/confirmo-releases) |
-| `cromma-code` | The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.<br>Version: `1.0.41`<br>[Homepage](https://cromma.ai/code) |
+| `cromma-code` | The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.<br>Version: `1.0.43`<br>[Homepage](https://cromma.ai/code) |
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
-| `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.34.7`<br>[Homepage](https://cursor.sh/) |
+| `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.34.8`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.14.30833`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
@@ -31,7 +31,7 @@ Active manifests: **59**
 | `feeluown` | FeelUOwn music player (with common plugins)<br>Version: `5.1.3`<br>[Homepage](https://feeluown.readthedocs.io) |
 | `fzf` | A general-purpose command-line fuzzy finder<br>Version: `0.75.0`<br>[Homepage](https://github.com/junegunn/fzf) |
 | `gsudo` | A Sudo for Windows<br>Version: `2.6.1`<br>[Homepage](https://gerardog.github.io/gsudo) |
-| `heptabase` | Heptabase is a visual note-taking app that helps you learn complex topics<br>Version: `1.119.2`<br>[Homepage](https://heptabase.com/) |
+| `heptabase` | Heptabase is a visual note-taking app that helps you learn complex topics<br>Version: `1.119.3`<br>[Homepage](https://heptabase.com/) |
 | `kaze` | A calm, quick browser with an agent that works in your tabs.<br>Version: `0.45.0`<br>[Homepage](https://kaze.build/) |
 | `lm-studio` | LM Studio is a desktop application for running local LLMs on your computer.<br>Version: `0.2.18`<br>[Homepage](https://lmstudio.ai/) |
 | `lody` | Manage all your code agents in one place.<br>Version: `0.120.0`<br>[Homepage](https://lody.ai/) |
@@ -59,18 +59,18 @@ Active manifests: **59**
 | `testmem5` | A RAM stress test tool for Windows<br>Version: `0.13.1`<br>[Homepage](https://github.com/CoolCmd/TestMem5) |
 | `texlive` | TeX Live is a cross-platform, free software distribution for the TeX typesetting system<br>Version: `2026`<br>[Homepage](https://tug.org/texlive/) |
 | `tigervnc-viewer` | TigerVNC Viewer is a VNC (Virtual Network Computing) client implementation that allows users to launch and interact with graphical applications on remote machines.<br>Version: `1.16.2`<br>[Homepage](http://tigervnc.org) |
-| `tldraw-offline` | A desktop app for drawing, diagramming, and whiteboarding with local files.<br>Version: `1.26.0`<br>[Homepage](https://offline.tldraw.com/) |
+| `tldraw-offline` | A desktop app for drawing, diagramming, and whiteboarding with local files.<br>Version: `1.27.0`<br>[Homepage](https://offline.tldraw.com/) |
 | `trae-cn` | Trae，致力于成为真正的 AI 工程师（The Real AI Engineer）。<br>Version: `2.3.24299`<br>[Homepage](https://www.trae.cn) |
 | `typstyle` | A code formatter for Typst<br>Version: `0.15.4`<br>[Homepage](https://github.com/typstyle-rs/typstyle) |
 | `utools` | 新一代效率工具平台<br>Version: `8.0.2`<br>[Homepage](https://u.tools/) |
 | `vesta` | A 3D visualization program for structural models, volumetric data such as electron/nuclear densities, and crystal morphologies.<br>Version: `3.5.8`<br>[Homepage](https://jp-minerals.org/vesta/en/) |
 | `void` | The open sourceAI code editor.<br>Version: `1.99.30044`<br>[Homepage](https://voideditor.com/) |
 | `vokie` | Vokie，立志做最快的AI语音输入法（西瓜说/Butter）<br>Version: `2.0.24`<br>[Homepage](https://xiguasay.com/) |
-| `vscode-insiders-np` | Visual Studio Code is a lightweight but powerful source code editor (Insiders Edition).<br>Version: `1.151.0-99e24a41a4091b3b7526dfea3b3fdca96596a074`<br>[Homepage](https://code.visualstudio.com/) |
+| `vscode-insiders-np` | Visual Studio Code is a lightweight but powerful source code editor (Insiders Edition).<br>Version: `1.151.0-8210c003220377e2407ebfb7c1f0850f692cc8d0`<br>[Homepage](https://code.visualstudio.com/) |
 | `winfsp` | Windows File System Proxy - FUSE for Windows<br>Version: `2.2.26323`<br>[Homepage](http://winfsp.dev) |
 | `yansu` | Yansu is a proactive AI agent that observes how you work and ships bespoke software on your behalf.<br>Version: `0.1.353`<br>[Homepage](https://yansu.ai) |
 | `zeal` | An offline documentation browser for software developers<br>Version: `0.9.2`<br>[Homepage](https://zealdocs.org) |
-| `zen-browser-optimized` | Experience tranquillity while browsing the web without people tracking you!<br>Version: `1.25.1b`<br>[Homepage](https://zen-browser.app/) |
+| `zen-browser-optimized` | Experience tranquillity while browsing the web without people tracking you!<br>Version: `1.26b`<br>[Homepage](https://zen-browser.app/) |
 | `ziggity` | A fast terminal UI for Git, written in Zig.<br>Version: `0.73.0`<br>[Homepage](https://ziggity.dev) |
 
 ## Pinned Archive History

@@ -1,4 +1,4 @@
-version: 3.34.7
+version: 3.34.8
 description: The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.
 homepage: https://cursor.sh/
 license:
@@ -6,12 +6,12 @@ license:
   url: https://www.cursor.com/terms-of-service
 architecture:
   64bit:
-    url: https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/x64/user-setup/CursorUserSetup-x64-3.34.7.exe
-    hash: 3c94ef1e3b783eeaf26e55abea3ef7f52b52de0b5a0ec773ab4e6de42065c32c
+    url: https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/win32/x64/user-setup/CursorUserSetup-x64-3.34.8.exe
+    hash: 0cbbed57a71ddf1f2d9d1828f9351fe5419505fc7738e2fc1ecda42facebe084
     extract_dir: '{code_GetDestDir}'
   arm64:
-    url: https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/arm64/user-setup/CursorUserSetup-arm64-3.34.7.exe
-    hash: b9f549b3fd29631a19f93c950ce4dce4f110ce04545dd28c1a3f623327f5fe44
+    url: https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/win32/arm64/user-setup/CursorUserSetup-arm64-3.34.8.exe
+    hash: 5704e08ec839690af3c01c37c5c97eed4eba1a97e4e8e70691712aa9ac664199
     extract_dir: '{code_GetDestDir}'
 innosetup: true
 bin:
