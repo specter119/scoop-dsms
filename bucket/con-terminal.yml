@@ -1,4 +1,4 @@
-version: 0.1.0-beta.225
+version: 0.1.0-beta.227
 description: The terminal emulator with AI harness, nothing more.
 homepage: https://con.nowledge.co/
 license:
@@ -6,8 +6,8 @@ license:
   url: https://github.com/nowledge-co/con-terminal/blob/main/LICENSE
 architecture:
   64bit:
-    url: https://github.com/nowledge-co/con-terminal/releases/download/v0.1.0-beta.225/con-0.1.0-beta.225-windows-x86_64.zip
-    hash: 938b85d0c55876361b9654ba16274a77a065a8a5f5d38e40f03665ace68a3d6a
+    url: https://github.com/nowledge-co/con-terminal/releases/download/v0.1.0-beta.227/con-0.1.0-beta.227-windows-x86_64.zip
+    hash: 90f4b6f5c35ae0a6f75c58f001dfae8bee4d591f83c782038d53f1ee154b89cf
 bin:
 - con-app.exe
 - con-cli.exe
