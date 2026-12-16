@@ -1,12 +1,12 @@
-version: 2.0.27
+version: 2.1.0
 description: Vokie，立志做最快的AI语音输入法（西瓜说/Butter）
 homepage: https://xiguasay.com/
 license:
   identifier: Proprietary
 architecture:
   64bit:
-    url: https://xiguasay.echooai.com/vokie/win/zh/vokie-2.0.27-x64.exe#/dl.7z
-    hash: sha512:e465d5a01e99307770fd2a285d55bd6117bc08a207bc141f544734a4364336c2d47d153500bb8bb51b261e9c2f12ae9d8cca9c572ff5f98fac3f0a790e9e2120
+    url: https://xiguasay.echooai.com/vokie/win/zh/vokie-2.1.0-x64.exe#/dl.7z
+    hash: sha512:21a4cd5b6b4760cb1895b64d8a524be477c075658405604a96e11126aa658aea58d020af97cf49a6c2be9c4b48daa2d71bfe92882298176d396b8f67089bbe37
     pre_install:
     - Expand-7zipArchive $dir/`$PLUGINSDIR/app-64.7z $dir -Removal
     - Remove-Item "$dir\`$PLUGINSDIR", "$dir\`$R0" -Recurse -Force -ErrorAction SilentlyContinue
