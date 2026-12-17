@@ -1,15 +1,15 @@
-version: 1.29.3
+version: 1.29.4
 description: The Rust toolchain installer
 homepage: https://github.com/rust-lang-nursery/rustup.rs
 license: MIT|Apache-2.0
 notes: 'To use the MSVC ABI without Visual Studio 2015 (or higher) installed, you will need the Visual Studio 2019 Build Tools: https://www.visualstudio.com/downloads/'
 architecture:
   64bit:
-    url: https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-pc-windows-msvc/rustup-init.exe
-    hash: 38027d51d69a5d05493627a0634dbea52d6cd793c8f072d2373d3f4163eec7db
+    url: https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-pc-windows-msvc/rustup-init.exe
+    hash: 0dc87b5146cae6cc2f7dd73ba0c44d5937cdbb50b3937d6a5bb3b9a8f303876b
   32bit:
-    url: https://static.rust-lang.org/rustup/archive/1.29.3/i686-pc-windows-msvc/rustup-init.exe
-    hash: fa448cc3839d6fbacb5ed1954c16f60c4d16e7e6476677a66fffb34dc91bd201
+    url: https://static.rust-lang.org/rustup/archive/1.29.4/i686-pc-windows-msvc/rustup-init.exe
+    hash: 49cf47cd5717c875ab8effc3b0a2018b084d693c1b5625454d16f38a09d1ad9a
 checkver:
   url: https://static.rust-lang.org/rustup/release-stable.toml
   regex: (?m)^version = '([\d.]+)'
