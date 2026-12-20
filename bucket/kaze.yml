@@ -1,11 +1,11 @@
-version: 0.48.0
+version: 0.48.1
 description: A calm, quick browser with an agent that works in your tabs.
 homepage: https://kaze.build/
 license:
   identifier: Proprietary
   url: https://kaze.build/
-url: https://github.com/jackwener/Kaze/releases/download/v0.48.0/Kaze-0.48.0-win-x64.exe#/dl.7z
-hash: sha512:f87f1f50adf4159704de5aa8ad42f0e8e08e34efba9305a302b01ad4b1afb43c53eddbad37195029a9df0593817222db5d2adda9db679375e9d759270cd82eb7
+url: https://github.com/jackwener/Kaze/releases/download/v0.48.1/Kaze-0.48.1-win-x64.exe#/dl.7z
+hash: sha512:3c0935bb466fe585c2c65d51fe205373ee993d7568feb204cbf3630a3bf9835f3971804d879c76c27d3f30f75e8292f0c119c3c86fccfeca05532e4f23404e30
 pre_install:
 - Expand-7zipArchive "$dir/`$PLUGINSDIR/app-64.7z" "$dir" -Removal
 - Remove-Item "$dir/`$PLUGINSDIR", "$dir/`$R0" -Recurse -Force -ErrorAction SilentlyContinue
