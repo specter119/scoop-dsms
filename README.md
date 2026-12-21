@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **59**
+Active manifests: **58**
 
 | Package | Description |
 | --- | --- |
@@ -33,7 +33,6 @@ Active manifests: **59**
 | `gsudo` | A Sudo for Windows<br>Version: `2.6.1`<br>[Homepage](https://gerardog.github.io/gsudo) |
 | `heptabase` | Heptabase is a visual note-taking app that helps you learn complex topics<br>Version: `1.119.3`<br>[Homepage](https://heptabase.com/) |
 | `kaze` | A calm, quick browser with an agent that works in your tabs.<br>Version: `0.48.1`<br>[Homepage](https://kaze.build/) |
-| `lm-studio` | LM Studio is a desktop application for running local LLMs on your computer.<br>Version: `0.2.18`<br>[Homepage](https://lmstudio.ai/) |
 | `lody` | Manage all your code agents in one place.<br>Version: `0.123.0`<br>[Homepage](https://lody.ai/) |
 | `ltex-ls` | LTEX LS — LTEX Language Server<br>Version: `16.0.0`<br>[Homepage](https://github.com/valentjn/ltex-ls) |
 | `micromamba` | Micromamba is a tiny version of mamba, the fast conda package installer.<br>Version: `2.10.0-0`<br>[Homepage](https://github.com/mamba-org/mamba) |
@@ -79,6 +78,7 @@ This section tracks manifests that have already been moved to `bucket/old`.
 
 | Package | Version | Archived At | Reason |
 | --- | --- | --- | --- |
+| `lm-studio` | `0.2.18` | 2026-12-21 | The checkver regex never captured a version, and upstream moved from the Squirrel installer to a new NSIS installer; the Extras bucket maintains current LM Studio releases as lmstudio. |
 | `wolfram-engine` | `14.1.0` | 2026-11-25 | Upstream stopped publishing the MSI package this manifest extracts; 15.x ships only a 3 GB zip wrapping a WiX burn bundle, which cannot be installed portably. |
 | `floatboat` | `0.2.3` | 2026-11-25 | Deleted at the maintainer's request; the vendor download endpoint rejects direct requests, so the manifest can no longer be installed or updated. |
 | `dream3d` | `6.5.171` | 2026-11-25 | Upstream declared 6.5.171 the final release, removed the public binaries and now hands out download links on request only; DREAM3D-NX is the supported successor. |

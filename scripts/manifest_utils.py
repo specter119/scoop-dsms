@@ -143,13 +143,6 @@ def load_archive_history(history_path: Path) -> list[dict[str, Any]]:
     return json.loads(history_path.read_text(encoding="utf-8"))
 
 
-def write_archive_history(history_path: Path, history: list[dict[str, Any]]) -> None:
-    history_path.write_text(
-        json.dumps(history, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
-
-
 def history_sort_key(entry: dict[str, Any]) -> tuple[int, str, str]:
     archived_at = str(entry.get("archived_at", ""))
     try:

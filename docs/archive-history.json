@@ -63,5 +63,17 @@
       "BlueQuartzSoftware/DREAM3D publishes no GitHub releases with Windows assets; DREAM3D-NX (dream3d.io) is a separate product."
     ],
     "source_repo": "BlueQuartzSoftware/DREAM3D"
+  },
+  {
+    "package": "lm-studio",
+    "version": "0.2.18",
+    "archived_at": "2026-12-21",
+    "reason": "The checkver regex never captured a version, and upstream moved from the Squirrel installer to a new NSIS installer; the Extras bucket maintains current LM Studio releases as lmstudio.",
+    "evidence": [
+      "The manifest stayed at 0.2.18 since 2024-04 and Excavator reported \"could not find new version in https://lmstudio.ai/\" on every run.",
+      "https://lmstudio.ai/ is now a landing page without a version number; current builds ship as https://installers.lmstudio.ai/win32/x64/0.4.32-3/LM-Studio-0.4.32-3-x64.exe (NSIS), which this manifest cannot install.",
+      "Extras bucket lmstudio.json tracks 0.4.32-3."
+    ],
+    "source_repo": null
   }
 ]

@@ -16,7 +16,7 @@ shortcuts:
 checkver:
   url: https://windsurf-stable.codeium.com/api/update/win32-x64-archive/stable/latest
   jsonpath: $.url
-  regex: stable/([a-f\d]+)/Devin-win32-x64-([\d.]+).zip
+  regex: stable/([^/]+)/Devin-win32-x64-([\d.]+)\.zip
   replace: ${2}
 autoupdate:
   architecture:

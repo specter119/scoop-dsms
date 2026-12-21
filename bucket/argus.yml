@@ -15,7 +15,8 @@ bin: Argus.exe
 shortcuts:
 - - Argus.exe
   - Argus
-checkver: github
+checkver:
+  github: https://github.com/Ray-lea/Argus
 autoupdate:
   architecture:
     64bit:

@@ -14,7 +14,8 @@ architecture:
     url: https://github.com/simoarpe/ziggity/releases/download/v0.73.0/ziggity-v0.73.0-x86_64-windows-gnu.zip
     hash: d29bc29838efc47154ed41e1eb42b984df018990c5e5b5b60e866cf6c7cc313f
 bin: ziggity.exe
-checkver: github
+checkver:
+  github: https://github.com/simoarpe/ziggity
 autoupdate:
   architecture:
     64bit:
