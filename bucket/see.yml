@@ -1,0 +1,25 @@
+version: 0.4.5
+description: A native code reader with a file tree, tabs, search, symbols, Git diffs and an embedded terminal.
+homepage: https://see.wibus.ren/
+license:
+  identifier: MIT
+  url: https://github.com/wibus-wee/see/blob/main/LICENSE
+architecture:
+  64bit:
+    url: https://github.com/wibus-wee/see/releases/download/v0.4.5/see-0.4.5-windows-amd64.tar.gz
+    hash: b63833fff16bcdaf7ed926b02e5eae16aff58a2505c0be6230d004451dd45ca5
+  arm64:
+    url: https://github.com/wibus-wee/see/releases/download/v0.4.5/see-0.4.5-windows-arm64.tar.gz
+    hash: d6a4891f349d8e152342b04514a9ae0e9ec98d9e6362011534fdf0c5377e0237
+bin: See.exe
+shortcuts:
+- - See.exe
+  - See
+checkver:
+  github: https://github.com/wibus-wee/see
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/wibus-wee/see/releases/download/v$version/see-$version-windows-amd64.tar.gz
+    arm64:
+      url: https://github.com/wibus-wee/see/releases/download/v$version/see-$version-windows-arm64.tar.gz
