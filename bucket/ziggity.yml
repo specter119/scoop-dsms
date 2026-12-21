@@ -1,4 +1,4 @@
-version: 0.73.0
+version: 0.76.0
 description: A fast terminal UI for Git, written in Zig.
 homepage: https://ziggity.dev
 license:
@@ -11,8 +11,8 @@ suggest:
   git: git
 architecture:
   64bit:
-    url: https://github.com/simoarpe/ziggity/releases/download/v0.73.0/ziggity-v0.73.0-x86_64-windows-gnu.zip
-    hash: d29bc29838efc47154ed41e1eb42b984df018990c5e5b5b60e866cf6c7cc313f
+    url: https://github.com/simoarpe/ziggity/releases/download/v0.76.0/ziggity-v0.76.0-x86_64-windows-gnu.zip
+    hash: 6faefa2b8c051975ac84f057f34e4bfebdca08ffa6bc14398d0538a0332c682e
 bin: ziggity.exe
 checkver:
   github: https://github.com/simoarpe/ziggity
