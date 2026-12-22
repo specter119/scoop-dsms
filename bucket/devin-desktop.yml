@@ -1,4 +1,4 @@
-version: 3.17.27
+version: 3.18.2
 description: Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.
 homepage: https://codeium.com/windsurf
 license:
@@ -6,8 +6,8 @@ license:
   url: https://codeium.com/terms-of-service-individual
 architecture:
   64bit:
-    url: https://windsurf-stable.codeiumdata.com/win32-x64-archive/stable/42de450d5a72459c003a41cb0c267ac27fadd7ca-6313aaa7a7fcc6fbfb6fdfd897eeac00/Devin-win32-x64-3.17.27.zip
-    hash: 0d4470887446817e0821fa1f6defba20737e0a9e89d4b218a5ae0d941ff184d4
+    url: https://windsurf-stable.codeiumdata.com/win32-x64-archive/stable/b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2/Devin-win32-x64-3.18.2.zip
+    hash: 80a80f333d7c106c7ef476f99d2922151dc5d2c0fe7e0be09b1ef329db29ead7
 bin:
 - bin\devin-desktop.cmd
 shortcuts:
