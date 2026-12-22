@@ -1,12 +1,12 @@
-version: 2.0.0
+version: 1.11.4
 description: Podman Terminal UI
 homepage: https://github.com/containers/podman-tui
 license:
   identifier: Apache-2.0
   url: https://github.com/containers/podman-tui/blob/main/LICENSE
-url: https://github.com/containers/podman-tui/releases/download/v2.0.0/podman-tui-release-windows_amd64.zip
-hash: 5ff23f19ea6acefdd5873282389fc02618acd6c28c527bf41d49b495a0dfb59d
-extract_dir: podman-tui-release-windows_amd64\podman-tui-2.0.0
+url: https://github.com/containers/podman-tui/releases/download/v1.11.4/podman-tui-release-windows_amd64.zip
+hash: 2ff0d03deeab6ac21a1c27422a38d7871415737e97d0efe04b89b04761a6ddeb
+extract_dir: podman-tui-release-windows_amd64\podman-tui-1.11.4
 post_install: Remove-Item "$dir\podman-tui-release-windows_amd64" -Force
 bin: podman-tui.exe
 checkver: github
