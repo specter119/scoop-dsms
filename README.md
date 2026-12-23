@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **61**
+Active manifests: **63**
 
 | Package | Description |
 | --- | --- |
@@ -25,6 +25,8 @@ Active manifests: **61**
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
 | `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.36.4`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
+| `darkline` | A free, native PDF reader and editor.<br>Version: `1.5.7`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.5.7`<br>[Homepage](https://anoma.ly/darkline) |
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.2`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |

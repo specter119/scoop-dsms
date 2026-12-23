@@ -1,0 +1,27 @@
+version: 1.5.7
+description: A free, native PDF reader and editor.
+homepage: https://anoma.ly/darkline
+license: Apache-2.0|MIT
+architecture:
+  64bit:
+    url: https://github.com/anomalyco/darkline/releases/download/v1.5.7/darkline-1.5.7-windows-x64-portable.exe#/darkline-desktop.exe
+    hash: 58e19b1cd059701cbc0b49fa3a0c786c25dba33dc495333a0ee73422af58ce04
+  arm64:
+    url: https://github.com/anomalyco/darkline/releases/download/v1.5.7/darkline-1.5.7-windows-arm64-portable.exe#/darkline-desktop.exe
+    hash: 239180441c1fe157671b86bf15879ebb6fe43087193f28c4f6242823837b2eb2
+post_install: New-Item "$dir\portable" -ItemType File -Force | Out-Null
+persist: Darkline Data
+shortcuts:
+- - darkline-desktop.exe
+  - Darkline
+checkver:
+  github: https://github.com/anomalyco/darkline
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-x64-portable.exe#/darkline-desktop.exe
+    arm64:
+      url: https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-arm64-portable.exe#/darkline-desktop.exe
+  hash:
+    url: https://github.com/anomalyco/darkline/releases/download/v$version/SHA256SUMS
+    regex: (?m)^([a-f0-9]{64})\s+$basename$
