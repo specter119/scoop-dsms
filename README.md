@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **59**
+Active manifests: **60**
 
 | Package | Description |
 | --- | --- |
@@ -28,6 +28,7 @@ Active manifests: **59**
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.2`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |
+| `eta` | An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.<br>Version: `0.2.0-rc.36`<br>[Homepage](https://eta.0xfe.tech) |
 | `feeluown` | FeelUOwn music player (with common plugins)<br>Version: `5.1.3`<br>[Homepage](https://feeluown.readthedocs.io) |
 | `fzf` | A general-purpose command-line fuzzy finder<br>Version: `0.76.0`<br>[Homepage](https://github.com/junegunn/fzf) |
 | `gsudo` | A Sudo for Windows<br>Version: `2.6.1`<br>[Homepage](https://gerardog.github.io/gsudo) |

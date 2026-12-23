@@ -1,0 +1,24 @@
+version: 0.2.0-rc.36
+description: An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.
+homepage: https://eta.0xfe.tech
+license:
+  identifier: MIT
+  url: https://github.com/0xfe-project/eta/blob/main/LICENSE
+architecture:
+  64bit:
+    url: https://github.com/0xfe-project/eta/releases/download/desktop-v0.2.0-rc.36/eta-desktop-windows-x64.zip
+    hash: 439596828bf89908cc6688dab12e907353f808abdb97f9d8d6b7a2a1a960b8d5
+extract_dir: Eta
+shortcuts:
+- - Eta.exe
+  - Eta
+checkver:
+  url: https://github.com/0xfe-project/eta/releases/download/desktop-channel-rc/latest.json
+  jsonpath: $.version
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/0xfe-project/eta/releases/download/desktop-v$version/eta-desktop-windows-x64.zip
+      hash:
+        url: https://github.com/0xfe-project/eta/releases/download/desktop-channel-rc/latest.json
+        jsonpath: $.platforms['windows-x86_64'].sha256
