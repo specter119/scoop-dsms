@@ -21,16 +21,16 @@ Active manifests: **63**
 | `choose` | A human-friendly and fast alternative to cut (and sometimes awk)<br>Version: `1.3.7`<br>[Homepage](https://github.com/theryangeary/choose) |
 | `con-terminal` | The terminal emulator with AI harness, nothing more.<br>Version: `0.1.0-beta.237`<br>[Homepage](https://con.nowledge.co/) |
 | `confirmo` | A desktop pet developed for Claude Code users.<br>Version: `1.0.96`<br>[Homepage](https://github.com/yetone/confirmo-releases) |
-| `cromma-code` | The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.<br>Version: `1.0.60`<br>[Homepage](https://cromma.ai/code) |
+| `cromma-code` | The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.<br>Version: `1.1.0`<br>[Homepage](https://cromma.ai/code) |
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
 | `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.36.4`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
-| `darkline` | A free, native PDF reader and editor.<br>Version: `1.5.7`<br>[Homepage](https://anoma.ly/darkline) |
-| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.5.7`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline` | A free, native PDF reader and editor.<br>Version: `1.5.9`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.5.9`<br>[Homepage](https://anoma.ly/darkline) |
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.2`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |
-| `eta` | An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.<br>Version: `0.2.0-rc.36`<br>[Homepage](https://eta.0xfe.tech) |
+| `eta` | An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.<br>Version: `0.2.0-rc.37`<br>[Homepage](https://eta.0xfe.tech) |
 | `feeluown` | FeelUOwn music player (with common plugins)<br>Version: `5.1.3`<br>[Homepage](https://feeluown.readthedocs.io) |
 | `fzf` | A general-purpose command-line fuzzy finder<br>Version: `0.76.0`<br>[Homepage](https://github.com/junegunn/fzf) |
 | `gsudo` | A Sudo for Windows<br>Version: `2.6.1`<br>[Homepage](https://gerardog.github.io/gsudo) |
@@ -40,9 +40,9 @@ Active manifests: **63**
 | `ltex-ls` | LTEX LS — LTEX Language Server<br>Version: `16.0.0`<br>[Homepage](https://github.com/valentjn/ltex-ls) |
 | `micromamba` | Micromamba is a tiny version of mamba, the fast conda package installer.<br>Version: `2.10.0-1`<br>[Homepage](https://github.com/mamba-org/mamba) |
 | `mpv` | Video player based on MPlayer/mplayer2 (builds by shinchiro) x86_64-v3 build<br>Version: `20261108-git-55d3feb45c`<br>[Homepage](https://mpv.io) |
-| `multica` | The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.<br>Version: `0.17.1`<br>[Homepage](https://github.com/multica-ai/multica) |
+| `multica` | The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.<br>Version: `0.17.2`<br>[Homepage](https://github.com/multica-ai/multica) |
 | `mygo-music` | A native music player you extend with plugins.<br>Version: `0.1.27`<br>[Homepage](https://music.egoist.dev/) |
-| `note-gen` | A free and open source note-taking application.<br>Version: `0.41.0`<br>[Homepage](https://github.com/codexu/note-gen) |
+| `note-gen` | A free and open source note-taking application.<br>Version: `0.42.0`<br>[Homepage](https://github.com/codexu/note-gen) |
 | `nvidia-geforce-driver` | NVIDIA GeForce Game Ready driver for GeForce graphics cards<br>Version: `621.47`<br>[Homepage](https://www.nvidia.com) |
 | `nvidia-rtx-driver-ode` | NVIDIA RTX Enterprise driver, Production Branch (ODE), for RTX PRO / Quadro workstation GPUs<br>Version: `621.47`<br>[Homepage](https://www.nvidia.com/en-us/drivers/) |
 | `nvidia-rtx-driver-qnf` | NVIDIA RTX Enterprise driver, New Feature Branch (QNF), for RTX PRO / Quadro workstation GPUs<br>Version: `616.92`<br>[Homepage](https://www.nvidia.com/en-us/drivers/) |
@@ -63,7 +63,7 @@ Active manifests: **63**
 | `testmem5` | A RAM stress test tool for Windows<br>Version: `0.13.1`<br>[Homepage](https://github.com/CoolCmd/TestMem5) |
 | `texlive` | TeX Live is a cross-platform, free software distribution for the TeX typesetting system<br>Version: `2026`<br>[Homepage](https://tug.org/texlive/) |
 | `tigervnc-viewer` | TigerVNC Viewer is a VNC (Virtual Network Computing) client implementation that allows users to launch and interact with graphical applications on remote machines.<br>Version: `1.16.2`<br>[Homepage](http://tigervnc.org) |
-| `tldraw-offline` | A desktop app for drawing, diagramming, and whiteboarding with local files.<br>Version: `1.27.0`<br>[Homepage](https://offline.tldraw.com/) |
+| `tldraw-offline` | A desktop app for drawing, diagramming, and whiteboarding with local files.<br>Version: `1.28.0`<br>[Homepage](https://offline.tldraw.com/) |
 | `trae-cn` | Trae，致力于成为真正的 AI 工程师（The Real AI Engineer）。<br>Version: `2.3.122315`<br>[Homepage](https://www.trae.cn) |
 | `typstyle` | A code formatter for Typst<br>Version: `0.15.4`<br>[Homepage](https://github.com/typstyle-rs/typstyle) |
 | `utools` | 新一代效率工具平台<br>Version: `8.0.2`<br>[Homepage](https://u.tools/) |

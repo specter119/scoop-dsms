@@ -1,4 +1,4 @@
-version: 1.0.60
+version: 1.1.0
 description: The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.
 homepage: https://cromma.ai/code
 license:
@@ -14,8 +14,8 @@ notes: |
   `scoop update cromma-code` to keep the Scoop copy current.
 architecture:
   64bit:
-    url: https://dl.cromma.ai/code/artifacts/1.0.60/CrommaCode-1.0.60-windows-x64-setup.exe#/setup.exe
-    hash: f86307ac299c432dd8f29f79c32a99c30c9bb050d79461ee3a507cce4256c58f
+    url: https://dl.cromma.ai/code/artifacts/1.1.0/CrommaCode-1.1.0-windows-x64-setup.exe#/setup.exe
+    hash: 4ef9eedfc1d1bea9e7d37fd50d6efae450593109c811505adf1215f5e0e1d441
 pre_install: |
   # The setup is a custom Rust installer: a 64-byte trailer ending in 'CCSETUP1' gives the
   # offset and length of a raw deflate stream holding a u32-prefixed JSON file list
