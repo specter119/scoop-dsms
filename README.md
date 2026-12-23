@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **60**
+Active manifests: **61**
 
 | Package | Description |
 | --- | --- |
@@ -54,6 +54,7 @@ Active manifests: **60**
 | `rsync` | rsync is an open source utility that provides fast incremental file transfer. cwRsync is a packaging of Rsync (link is external) for Windows.<br>Version: `6.5.0`<br>[Homepage](https://www.itefix.net/cwrsync) |
 | `rustup-msvc-np` | The Rust toolchain installer<br>Version: `1.29.4`<br>[Homepage](https://github.com/rust-lang-nursery/rustup.rs) |
 | `sarasa-term-sc-nerd` | Nerd Fonts patched 'Sarasa-Term-SC' Font family. (Monospace version, Nerd Fonts Symbol/Icon will be always 1 cell wide)<br>Version: `2.3.1`<br>[Homepage](https://github.com/laishulu/Sarasa-Term-SC-Nerd) |
+| `sculta` | A pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender with B-rep modeling, CLI, and MCP server.<br>Version: `0.4.7`<br>[Homepage](https://github.com/wrong-nebula/sculta) |
 | `see` | A native code reader with a file tree, tabs, search, symbols, Git diffs and an embedded terminal.<br>Version: `0.4.5`<br>[Homepage](https://see.wibus.ren/) |
 | `spark` | A unified analytics engine for large-scale data processing.<br>Version: `4.3.0`<br>[Homepage](https://spark.apache.org/) |
 | `terminus-player` | A free Media Player for Emby and Jellyfin.<br>Version: `1.7.1-221122`<br>[Homepage](https://github.com/Terminus-Media/jellyfin-media-player) |
