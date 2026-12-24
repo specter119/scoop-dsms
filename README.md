@@ -9,12 +9,13 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **64**
+Active manifests: **67**
 
 | Package | Description |
 | --- | --- |
 | `acrylic-dns` | A local DNS proxy for Windows with caching and custom HOSTS file support for wildcards and regular expressions<br>Version: `2.2.1`<br>[Homepage](https://mayakron.altervista.org/support/acrylic/Home.htm) |
 | `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.33`<br>[Homepage](https://anystorage.dev/) |
+| `arcmd` | A native Markdown editor built with Go, inspired by Arc.<br>Version: `0.9.5`<br>[Homepage](https://arcmd.wl.do/) |
 | `argus` | A fast, modern task manager for Windows, built with Rust and GPUI.<br>Version: `0.9.2`<br>[Homepage](https://argustask.com) |
 | `arke` | A file explorer for Windows that never freezes<br>Version: `0.14.2`<br>[Homepage](https://github.com/Koimsurai/Arke) |
 | `azurestorageexplorer` | Easily manage the contents of Azure storage account.<br>Version: `1.48.0`<br>[Homepage](https://azure.microsoft.com/en-us/features/storage-explorer/) |
@@ -40,6 +41,7 @@ Active manifests: **64**
 | `lody` | Manage all your code agents in one place.<br>Version: `0.124.0`<br>[Homepage](https://lody.ai/) |
 | `ltex-ls` | LTEX LS — LTEX Language Server<br>Version: `16.0.0`<br>[Homepage](https://github.com/valentjn/ltex-ls) |
 | `micromamba` | Micromamba is a tiny version of mamba, the fast conda package installer.<br>Version: `2.10.0-1`<br>[Homepage](https://github.com/mamba-org/mamba) |
+| `mioclip` | Native high-performance Windows selection toolbar built with Rust — PopClip for Windows.<br>Version: `0.5.0`<br>[Homepage](https://mioclip.github.io) |
 | `mpv` | Video player based on MPlayer/mplayer2 (builds by shinchiro) x86_64-v3 build<br>Version: `20261108-git-55d3feb45c`<br>[Homepage](https://mpv.io) |
 | `multica` | The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.<br>Version: `0.17.2`<br>[Homepage](https://github.com/multica-ai/multica) |
 | `mygo-music` | A native music player you extend with plugins.<br>Version: `0.1.27`<br>[Homepage](https://music.egoist.dev/) |
@@ -57,6 +59,7 @@ Active manifests: **64**
 | `rsync` | rsync is an open source utility that provides fast incremental file transfer. cwRsync is a packaging of Rsync (link is external) for Windows.<br>Version: `6.5.0`<br>[Homepage](https://www.itefix.net/cwrsync) |
 | `rustup-msvc-np` | The Rust toolchain installer<br>Version: `1.29.4`<br>[Homepage](https://github.com/rust-lang-nursery/rustup.rs) |
 | `sarasa-term-sc-nerd` | Nerd Fonts patched 'Sarasa-Term-SC' Font family. (Monospace version, Nerd Fonts Symbol/Icon will be always 1 cell wide)<br>Version: `2.3.1`<br>[Homepage](https://github.com/laishulu/Sarasa-Term-SC-Nerd) |
+| `scoop-deck` | A native Windows GUI for Scoop, built with Rust and NSH.<br>Version: `0.3.1`<br>[Homepage](https://github.com/JQiue/scoop-deck) |
 | `sculta` | A pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender with B-rep modeling, CLI, and MCP server.<br>Version: `0.4.8`<br>[Homepage](https://github.com/wrong-nebula/sculta) |
 | `see` | A native code reader with a file tree, tabs, search, symbols, Git diffs and an embedded terminal.<br>Version: `0.4.5`<br>[Homepage](https://see.wibus.ren/) |
 | `spark` | A unified analytics engine for large-scale data processing.<br>Version: `4.3.0`<br>[Homepage](https://spark.apache.org/) |

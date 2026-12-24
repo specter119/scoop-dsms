@@ -1,0 +1,28 @@
+version: 0.5.0
+description: Native high-performance Windows selection toolbar built with Rust — PopClip for Windows.
+homepage: https://mioclip.github.io
+license:
+  identifier: GPL-3.0-only
+  url: https://github.com/mioclip/mioclip/blob/main/LICENSE
+notes: |-
+  The portable build does not write to the registry, so mioclip:// web install
+  links and .mioclipextz file associations are unavailable. Use Extensions →
+  Install from URL inside the app instead.
+architecture:
+  64bit:
+    url: https://github.com/mioclip/mioclip/releases/download/v0.5.0/MioClip-0.5.0-windows-x86_64.zip
+    hash: e858261f873f0f4ef5d96ebef2bd30a09686d21e6ec2e27b1d9c67e4c41782be
+extract_dir: MioClip
+bin: MioClip.exe
+shortcuts:
+- - MioClip.exe
+  - MioClip
+checkver:
+  github: https://github.com/mioclip/mioclip
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/mioclip/mioclip/releases/download/v$version/MioClip-$version-windows-x86_64.zip
+      hash:
+        url: https://github.com/mioclip/mioclip/releases/download/v$version/latest.json
+        jsonpath: $.platforms['windows-x86_64'].sha256

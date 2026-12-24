@@ -1,0 +1,25 @@
+version: 0.3.1
+description: A native Windows GUI for Scoop, built with Rust and NSH.
+homepage: https://github.com/JQiue/scoop-deck
+license:
+  identifier: MIT
+  url: https://github.com/JQiue/scoop-deck/blob/dev/LICENSE
+notes: ScoopDeck works directly on your local Scoop installation and expects `scoop` to be available on PATH.
+architecture:
+  64bit:
+    url: https://github.com/JQiue/scoop-deck/releases/download/v0.3.1/ScoopDeck.zip
+    hash: 3a3eee30812b363cca763ede45f68ac4ed81cfd212aa5068783a9d2107d0698d
+extract_dir: ScoopDeck
+bin: ScoopDeck.exe
+shortcuts:
+- - ScoopDeck.exe
+  - ScoopDeck
+checkver:
+  github: https://github.com/JQiue/scoop-deck
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/JQiue/scoop-deck/releases/download/v$version/ScoopDeck.zip
+      hash:
+        url: https://github.com/JQiue/scoop-deck/releases/download/v$version/scoop-deck.json
+        jsonpath: $.architecture['64bit'].hash
