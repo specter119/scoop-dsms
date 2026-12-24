@@ -1,4 +1,4 @@
-version: 0.4.8
+version: 0.5.0
 description: A pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender with B-rep modeling, CLI, and MCP server.
 homepage: https://github.com/wrong-nebula/sculta
 license:
@@ -6,8 +6,8 @@ license:
   url: https://github.com/wrong-nebula/sculta/blob/main/LICENSE
 architecture:
   64bit:
-    url: https://github.com/wrong-nebula/sculta/releases/download/v0.4.8/sculta-windows-x86_64.zip
-    hash: f86616293c7c3f1fe27e65ee55e001e48e5a8409084b963e1b31cd2f562702dd
+    url: https://github.com/wrong-nebula/sculta/releases/download/v0.5.0/sculta-windows-x86_64.zip
+    hash: 99af881e209b72d4fadd06d047e3b774b9e362570ac7c5f93041c22ee1a0a16c
 bin:
 - sculta.exe
 - sculta-mcp.exe
