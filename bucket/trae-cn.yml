@@ -1,11 +1,11 @@
-version: 2.3.122315
+version: 2.3.124243
 description: Trae，致力于成为真正的 AI 工程师（The Real AI Engineer）。
 homepage: https://www.trae.cn
 license: Freeware
 architecture:
   64bit:
-    url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.122315/win32/TRAE_CN-Setup-x64.exe
-    hash: 08416c8c496555931c4736de5d75c29924882a234725f74de11855716ac9e9ee
+    url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.124243/win32/TRAE_CN-Setup-x64.exe
+    hash: 41318c981cb814c6530b3e14fb12e89fb5a4dfa835062cc3cd4d2fd01eac4854
     extract_dir: '{code_GetDestDir}'
 innosetup: true
 bin: bin/trae-cn.cmd
