@@ -9,7 +9,7 @@ To refresh this document locally, run `uv run scripts/generate_readme.py --write
 
 ## Available Packages
 
-Active manifests: **67**
+Active manifests: **68**
 
 | Package | Description |
 | --- | --- |
@@ -62,6 +62,7 @@ Active manifests: **67**
 | `scoop-deck` | A native Windows GUI for Scoop, built with Rust and NSH.<br>Version: `0.3.1`<br>[Homepage](https://github.com/JQiue/scoop-deck) |
 | `sculta` | A pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender with B-rep modeling, CLI, and MCP server.<br>Version: `0.5.0`<br>[Homepage](https://github.com/wrong-nebula/sculta) |
 | `see` | A native code reader with a file tree, tabs, search, symbols, Git diffs and an embedded terminal.<br>Version: `0.4.5`<br>[Homepage](https://see.wibus.ren/) |
+| `sip` | Sip · 细品 — a native desktop reader for RSS, podcasts, videos, social feeds and ebooks with bilingual transcripts, source-cited AI assistance and knowledge cards.<br>Version: `0.5.3`<br>[Homepage](https://sip.qiaomu.ai/) |
 | `spark` | A unified analytics engine for large-scale data processing.<br>Version: `4.3.0`<br>[Homepage](https://spark.apache.org/) |
 | `terminus-player` | A free Media Player for Emby and Jellyfin.<br>Version: `1.7.1-221122`<br>[Homepage](https://github.com/Terminus-Media/jellyfin-media-player) |
 | `testmem5` | A RAM stress test tool for Windows<br>Version: `0.13.1`<br>[Homepage](https://github.com/CoolCmd/TestMem5) |

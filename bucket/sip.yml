@@ -1,0 +1,28 @@
+version: 0.5.3
+description: Sip · 细品 — a native desktop reader for RSS, podcasts, videos, social feeds and ebooks with bilingual transcripts, source-cited AI assistance and knowledge cards.
+homepage: https://sip.qiaomu.ai/
+license:
+  identifier: AGPL-3.0-only
+  url: https://github.com/joeseesun/sip/blob/main/LICENSE
+notes: |-
+  PDF export and explainer videos require the Microsoft Edge WebView2 Runtime.
+  On Windows, Sip can check for new releases but does not install them; update
+  with `scoop update sip`.
+architecture:
+  64bit:
+    url: https://github.com/joeseesun/sip/releases/download/v0.5.3/Sip-0.5.3-windows-x86_64.zip
+    hash: cb84fbce9f179fba7e548c11e8d72dcb9c52f202f0d9f00729241da60eebc0c4
+extract_dir: Sip
+bin: Sip.exe
+shortcuts:
+- - Sip.exe
+  - Sip
+checkver:
+  github: https://github.com/joeseesun/sip
+autoupdate:
+  architecture:
+    64bit:
+      url: https://github.com/joeseesun/sip/releases/download/v$version/Sip-$version-windows-x86_64.zip
+      hash:
+        url: https://github.com/joeseesun/sip/releases/download/v$version/Sip-$version-windows-x86_64.zip.sha256
+        regex: (?m)^([a-f0-9]{64})\s+$basename$
