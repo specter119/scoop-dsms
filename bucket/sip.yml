@@ -1,4 +1,4 @@
-version: 0.5.4
+version: 0.5.5
 description: Sip · 细品 — a native desktop reader for RSS, podcasts, videos, social feeds and ebooks with bilingual transcripts, source-cited AI assistance and knowledge cards.
 homepage: https://sip.qiaomu.ai/
 license:
@@ -10,8 +10,8 @@ notes: |-
   with `scoop update sip`.
 architecture:
   64bit:
-    url: https://github.com/joeseesun/sip/releases/download/v0.5.4/Sip-0.5.4-windows-x86_64.zip
-    hash: 3372b8e9747b5ca2d66ada8952f5a28db9a6e92d074fb814c3b4052a345dd5a5
+    url: https://github.com/joeseesun/sip/releases/download/v0.5.5/Sip-0.5.5-windows-x86_64.zip
+    hash: 55d1b16e52e3c8409287524c9aef3c9892af7908113f6d316e459fbdd8073dff
 extract_dir: Sip
 bin: Sip.exe
 shortcuts:
