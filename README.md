@@ -14,7 +14,7 @@ Active manifests: **68**
 | Package | Description |
 | --- | --- |
 | `acrylic-dns` | A local DNS proxy for Windows with caching and custom HOSTS file support for wildcards and regular expressions<br>Version: `2.2.1`<br>[Homepage](https://mayakron.altervista.org/support/acrylic/Home.htm) |
-| `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.33`<br>[Homepage](https://anystorage.dev/) |
+| `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.34`<br>[Homepage](https://anystorage.dev/) |
 | `arcmd` | A native Markdown editor built with Go, inspired by Arc.<br>Version: `0.9.5`<br>[Homepage](https://arcmd.wl.do/) |
 | `argus` | A fast, modern task manager for Windows, built with Rust and GPUI.<br>Version: `0.9.2`<br>[Homepage](https://argustask.com) |
 | `arke` | A file explorer for Windows that never freezes<br>Version: `0.15.0`<br>[Homepage](https://github.com/Koimsurai/Arke) |
@@ -27,9 +27,9 @@ Active manifests: **68**
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
 | `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.36.4`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
-| `darkline` | A free, native PDF reader and editor.<br>Version: `1.5.14`<br>[Homepage](https://anoma.ly/darkline) |
-| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.5.14`<br>[Homepage](https://anoma.ly/darkline) |
-| `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.2`<br>[Homepage](https://codeium.com/windsurf) |
+| `darkline` | A free, native PDF reader and editor.<br>Version: `1.5.16`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.5.16`<br>[Homepage](https://anoma.ly/darkline) |
+| `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.13`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |
 | `eta` | An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.<br>Version: `0.2.0-rc.39`<br>[Homepage](https://eta.0xfe.tech) |

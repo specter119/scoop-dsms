@@ -1,9 +1,9 @@
-version: 0.2.33
+version: 0.2.34
 description: Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.
 homepage: https://anystorage.dev/
 license: Unknown
-url: https://github.com/Kilerd/anystorage-release/releases/download/v0.2.33/AnyStorage_0.2.33_x64_en-US.msi
-hash: 6d43f04974ff1cb4f6d76b4590bf881f7204e767a788502cf24579158c53c352
+url: https://github.com/Kilerd/anystorage-release/releases/download/v0.2.34/AnyStorage_0.2.34_x64_en-US.msi
+hash: c82a8bc5fff54a90766f77ce1d4c0f44b75b0d8e8c2f9fca4601bf7956764d21
 extract_dir: PFiles\AnyStorage
 bin: AnyStorage.exe
 shortcuts:
