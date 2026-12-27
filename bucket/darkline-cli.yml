@@ -1,14 +1,14 @@
-version: 1.7.2
+version: 1.7.5
 description: The command-line interface for Darkline, a free, native PDF reader and editor.
 homepage: https://anoma.ly/darkline
 license: Apache-2.0|MIT
 architecture:
   64bit:
-    url: https://github.com/anomalyco/darkline/releases/download/v1.7.2/darkline-1.7.2-windows-x64.exe#/darkline.exe
-    hash: 05b26552418271efa1b02bf0003df3a7db424e6d09ff5e9ee2218fa1543d0e34
+    url: https://github.com/anomalyco/darkline/releases/download/v1.7.5/darkline-1.7.5-windows-x64.exe#/darkline.exe
+    hash: ce9037b2f3af13b9d2876af1b110ffdb6a01e59b887e87c8772d2f78e782d267
   arm64:
-    url: https://github.com/anomalyco/darkline/releases/download/v1.7.2/darkline-1.7.2-windows-arm64.exe#/darkline.exe
-    hash: 1f85643a0f6954f5e683f4addd39ff8994b024ffbdeee21d7ddb4c42a0b90aac
+    url: https://github.com/anomalyco/darkline/releases/download/v1.7.5/darkline-1.7.5-windows-arm64.exe#/darkline.exe
+    hash: 67a879683b6c45545bc5e82d6194a01dee3c56722aaa870b20672250a7220b44
 bin: darkline.exe
 checkver:
   github: https://github.com/anomalyco/darkline
