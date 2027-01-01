@@ -27,8 +27,8 @@ Active manifests: **68**
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
 | `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.37.9`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
-| `darkline` | A free, native PDF reader and editor.<br>Version: `1.10.0`<br>[Homepage](https://anoma.ly/darkline) |
-| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.10.0`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline` | A free, native PDF reader and editor.<br>Version: `1.10.2`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.10.2`<br>[Homepage](https://anoma.ly/darkline) |
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.13`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |
@@ -62,7 +62,7 @@ Active manifests: **68**
 | `scoop-deck` | A native Windows GUI for Scoop, built with Rust and NSH.<br>Version: `0.3.1`<br>[Homepage](https://github.com/JQiue/scoop-deck) |
 | `sculta` | A pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender with B-rep modeling, CLI, and MCP server.<br>Version: `0.6.0`<br>[Homepage](https://github.com/wrong-nebula/sculta) |
 | `see` | A native code reader with a file tree, tabs, search, symbols, Git diffs and an embedded terminal.<br>Version: `0.4.8`<br>[Homepage](https://see.wibus.ren/) |
-| `sip` | Sip · 细品 — a native desktop reader for RSS, podcasts, videos, social feeds and ebooks with bilingual transcripts, source-cited AI assistance and knowledge cards.<br>Version: `0.5.16`<br>[Homepage](https://sip.qiaomu.ai/) |
+| `sip` | Sip · 细品 — a native desktop reader for RSS, podcasts, videos, social feeds and ebooks with bilingual transcripts, source-cited AI assistance and knowledge cards.<br>Version: `0.5.17`<br>[Homepage](https://sip.qiaomu.ai/) |
 | `spark` | A unified analytics engine for large-scale data processing.<br>Version: `4.3.0`<br>[Homepage](https://spark.apache.org/) |
 | `terminus-player` | A free Media Player for Emby and Jellyfin.<br>Version: `1.7.1-221122`<br>[Homepage](https://github.com/Terminus-Media/jellyfin-media-player) |
 | `testmem5` | A RAM stress test tool for Windows<br>Version: `0.13.1`<br>[Homepage](https://github.com/CoolCmd/TestMem5) |
