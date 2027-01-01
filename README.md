@@ -14,21 +14,21 @@ Active manifests: **68**
 | Package | Description |
 | --- | --- |
 | `acrylic-dns` | A local DNS proxy for Windows with caching and custom HOSTS file support for wildcards and regular expressions<br>Version: `2.2.1`<br>[Homepage](https://mayakron.altervista.org/support/acrylic/Home.htm) |
-| `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.36`<br>[Homepage](https://anystorage.dev/) |
+| `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.37`<br>[Homepage](https://anystorage.dev/) |
 | `arcmd` | A native Markdown editor built with Go, inspired by Arc.<br>Version: `1.0.3`<br>[Homepage](https://arcmd.wl.do/) |
 | `argus` | A fast, modern task manager for Windows, built with Rust and GPUI.<br>Version: `0.10.1`<br>[Homepage](https://argustask.com) |
 | `arke` | A file explorer for Windows that never freezes<br>Version: `0.15.2`<br>[Homepage](https://github.com/Koimsurai/Arke) |
 | `azurestorageexplorer` | Easily manage the contents of Azure storage account.<br>Version: `1.48.0`<br>[Homepage](https://azure.microsoft.com/en-us/features/storage-explorer/) |
 | `cherry-studio` | Cherry Studio - AI-powered coding assistant<br>Version: `2.2.12`<br>[Homepage](https://cherry-ai.com/) |
 | `choose` | A human-friendly and fast alternative to cut (and sometimes awk)<br>Version: `1.3.7`<br>[Homepage](https://github.com/theryangeary/choose) |
-| `con-terminal` | The terminal emulator with AI harness, nothing more.<br>Version: `0.1.0-beta.256`<br>[Homepage](https://con.nowledge.co/) |
+| `con-terminal` | The terminal emulator with AI harness, nothing more.<br>Version: `1.0.2`<br>[Homepage](https://con.nowledge.co/) |
 | `confirmo` | A desktop pet developed for Claude Code users.<br>Version: `1.0.96`<br>[Homepage](https://github.com/yetone/confirmo-releases) |
 | `cromma-code` | The gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents.<br>Version: `1.1.12`<br>[Homepage](https://cromma.ai/code) |
 | `cuda` | A parallel computing platform and programming model invented by NVIDIA.<br>Version: `13.5.1`<br>[Homepage](https://developer.nvidia.com/cuda-toolkit) |
 | `cursor` | The AI-first code editor with powerful AI features for code completion, refactoring, and chat assistance.<br>Version: `3.37.9`<br>[Homepage](https://cursor.sh/) |
 | `cytoscape` | An open source software platform for visualizing complex networks and integrating these with any type of attribute data.<br>Version: `3.10.5`<br>[Homepage](https://cytoscape.org/index.html) |
-| `darkline` | A free, native PDF reader and editor.<br>Version: `1.10.2`<br>[Homepage](https://anoma.ly/darkline) |
-| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.10.2`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline` | A free, native PDF reader and editor.<br>Version: `1.10.7`<br>[Homepage](https://anoma.ly/darkline) |
+| `darkline-cli` | The command-line interface for Darkline, a free, native PDF reader and editor.<br>Version: `1.10.7`<br>[Homepage](https://anoma.ly/darkline) |
 | `devin-desktop` | Devin Desktop (formerly Windsurf) is an AI IDE that keeps you in the flow.<br>Version: `3.18.13`<br>[Homepage](https://codeium.com/windsurf) |
 | `dita-ot` | An open-source publishing engine for XML content authored in the Darwin Information Typing Architecture.<br>Version: `4.4.2`<br>[Homepage](https://www.dita-ot.org/) |
 | `ditto` | An enhanced clipboard manager<br>Version: `3.25.113.0`<br>[Homepage](https://ditto-cp.sourceforge.io) |

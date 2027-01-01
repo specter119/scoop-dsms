@@ -1,14 +1,14 @@
-version: 1.10.2
+version: 1.10.7
 description: A free, native PDF reader and editor.
 homepage: https://anoma.ly/darkline
 license: Apache-2.0|MIT
 architecture:
   64bit:
-    url: https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-x64-portable.exe#/darkline-desktop.exe
-    hash: eef627afcfca73ea687e06377f4c584f61d7571075748411f7f8bbb1a7114996
+    url: https://github.com/anomalyco/darkline/releases/download/v1.10.7/darkline-1.10.7-windows-x64-portable.exe#/darkline-desktop.exe
+    hash: 3cefecf5acc9d4decbd76fdcb10f6498f909e67970ead84a61d5850d113f74ec
   arm64:
-    url: https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-arm64-portable.exe#/darkline-desktop.exe
-    hash: 732852d393bcc10df69b14c4784c2494365a769174012a54df0db0c72b4f439d
+    url: https://github.com/anomalyco/darkline/releases/download/v1.10.7/darkline-1.10.7-windows-arm64-portable.exe#/darkline-desktop.exe
+    hash: 4ff38e12b5ecb0d16a05547838afef584f78df81d8faa39cc9f1a0b47eed8fb4
 post_install: New-Item "$dir\portable" -ItemType File -Force | Out-Null
 persist: Darkline Data
 shortcuts:
