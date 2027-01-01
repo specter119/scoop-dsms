@@ -1,4 +1,4 @@
-version: 0.6.4-rc.1
+version: 0.6.4-rc.3
 description: An all-in-one workspace that runs and coordinates multiple coding agents across desktop, mobile, web, and terminal.
 homepage: https://eta.0xfe.tech
 license:
@@ -6,8 +6,8 @@ license:
   url: https://github.com/0xfe-project/eta/blob/main/LICENSE
 architecture:
   64bit:
-    url: https://github.com/0xfe-project/eta/releases/download/desktop-v0.6.4-rc.1/eta-desktop-windows-x64.zip
-    hash: 7b06390ae2b3819c04d70c0fb13176f871de679da08d96cc7d9233230d69bafd
+    url: https://github.com/0xfe-project/eta/releases/download/desktop-v0.6.4-rc.3/eta-desktop-windows-x64.zip
+    hash: aa8ff45c465daa448365b9d611ed836baee5a9665fe5691a7331745db932ae49
 extract_dir: Eta
 shortcuts:
 - - Eta.exe
