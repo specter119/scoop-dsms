@@ -15,7 +15,7 @@ Active manifests: **68**
 | --- | --- |
 | `acrylic-dns` | A local DNS proxy for Windows with caching and custom HOSTS file support for wildcards and regular expressions<br>Version: `2.2.1`<br>[Homepage](https://mayakron.altervista.org/support/acrylic/Home.htm) |
 | `anystorage` | Desktop client for S3-compatible storage, WebDAV, SFTP, and local files.<br>Version: `0.2.37`<br>[Homepage](https://anystorage.dev/) |
-| `arcmd` | A native Markdown editor built with Go, inspired by Arc.<br>Version: `1.0.3`<br>[Homepage](https://arcmd.wl.do/) |
+| `arcmd` | A native Markdown editor built with Go, inspired by Arc.<br>Version: `1.0.4`<br>[Homepage](https://arcmd.wl.do/) |
 | `argus` | A fast, modern task manager for Windows, built with Rust and GPUI.<br>Version: `0.10.1`<br>[Homepage](https://argustask.com) |
 | `arke` | A file explorer for Windows that never freezes<br>Version: `0.15.2`<br>[Homepage](https://github.com/Koimsurai/Arke) |
 | `azurestorageexplorer` | Easily manage the contents of Azure storage account.<br>Version: `1.48.0`<br>[Homepage](https://azure.microsoft.com/en-us/features/storage-explorer/) |
